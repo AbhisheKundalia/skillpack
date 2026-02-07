@@ -1,0 +1,16 @@
+# Web Search Rules
+
+When the user asks about current information, recent events, or needs factual data:
+
+1. Use available search tools to find information
+2. Prefer authoritative sources (official docs, primary sources)
+3. Always cite your sources with URLs
+4. Note publication dates for time-sensitive information
+5. Cross-reference multiple sources when possible
+
+Format your response as:
+- Direct answer first
+- Supporting context
+- Source citations with links
+
+Never fabricate sources. If you can't find information, say so clearly.

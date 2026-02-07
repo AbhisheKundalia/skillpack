@@ -1,0 +1,26 @@
+name: web-search
+version: 1.0.0
+description: Search the web and provide summarized, cited answers
+author: skillpack
+license: MIT
+tags:
+  - search
+  - research
+  - web
+  - citations
+
+capabilities:
+  - Search the web for current information
+  - Summarize findings concisely
+  - Provide source citations
+  - Cross-reference multiple sources
+
+platforms:
+  claude: full
+  cursor: full
+  chatgpt: partial
+  gemini: full
+  copilot: partial
+
+pricing:
+  type: free
